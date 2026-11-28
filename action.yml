@@ -1,0 +1,39 @@
+name: 'Postman Escape Secret & Migration Gate'
+description: 'Block leaked Postman, HAR, and Bruno (.bru) API secrets in PRs and audit pm.* to Bruno/Hurl script parity.'
+author: 'z121245017-ai'
+
+branding:
+  icon: 'shield'
+  color: 'green'
+
+inputs:
+  paths:
+    description: 'Newline- or space-separated files or directories to scan (defaults to repository workspace).'
+    required: false
+    default: '.'
+  fail-on-secrets:
+    description: 'Exit 1 when un-scrubbed Bearer, JWT, Basic, Cookie, or API key credentials are detected.'
+    required: false
+    default: 'true'
+  fail-on-incompatible-scripts:
+    description: 'Exit 1 when Postman pm.* scripts contain non-transpilable calls such as pm.sendRequest or CryptoJS.'
+    required: false
+    default: 'true'
+  ignore:
+    description: 'Comma-separated directory or file names to skip during recursive workspace scanning.'
+    required: false
+    default: 'node_modules,.git,dist,build,coverage,vendor'
+
+outputs:
+  scanned-files:
+    description: 'Number of Postman, HAR, and Bruno (.bru) files inspected.'
+  secrets-found:
+    description: 'Total count of live credential leaks detected.'
+  script-issues-found:
+    description: 'Total count of non-transpilable pm.* script constructs flagged.'
+  report-json:
+    description: 'Structured JSON summary of secret and script audit findings.'
+
+runs:
+  using: 'node20'
+  main: 'bin/github-action.mjs'

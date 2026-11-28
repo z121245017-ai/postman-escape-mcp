@@ -1,0 +1,23 @@
+meta {
+  name: Service Health Check
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{api_base_url}}/v1/health
+  body: none
+  auth: bearer
+}
+
+headers {
+  Accept: application/json
+}
+
+auth:bearer {
+  token: {{auth_bearer_token}}
+}
+
+assert {
+  res.status: eq 200
+}

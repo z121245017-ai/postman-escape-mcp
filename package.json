@@ -1,0 +1,40 @@
+{
+  "name": "postman-escape-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server, CLI, and GitHub Action to migrate Postman Collections & HAR captures to Git-native Bruno (.bru) and Hurl (.hurl) suites while blocking leaked API credentials.",
+  "type": "module",
+  "license": "MIT",
+  "author": "z121245017-ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/z121245017-ai/postman-escape-mcp.git"
+  },
+  "homepage": "https://github.com/z121245017-ai/postman-escape-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/z121245017-ai/postman-escape-mcp/issues"
+  },
+  "bin": {
+    "postman-escape-mcp": "./bin/postman-escape-mcp.mjs",
+    "postman-escape-action": "./bin/github-action.mjs"
+  },
+  "main": "./src/mcpServer.mjs",
+  "scripts": {
+    "start": "node ./bin/postman-escape-mcp.mjs",
+    "test": "node --test ./test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postman",
+    "bruno",
+    "hurl",
+    "har",
+    "secret-scanning",
+    "github-actions",
+    "api-testing",
+    "gitops"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
