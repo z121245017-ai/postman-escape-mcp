@@ -2,6 +2,10 @@
 
 [![z121245017-ai/postman-escape-mcp MCP server](https://glama.ai/mcp/servers/z121245017-ai/postman-escape-mcp/badges/score.svg)](https://glama.ai/mcp/servers/z121245017-ai/postman-escape-mcp)
 
+> - **Interactive Browser Sandbox (6 Tools, Zero Upload)**: **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)** — Test companion JSON/BigInt schema, supply-chain lockfile, and PII sanitization engines in browser RAM (`connect-src 'none'`).
+> - **Open-Core Edition Split**: This MIT repo provides the full local CLI, `stdio` MCP server, and `@v1` GitHub Action; NovaCraft's commercial Pro line provides portable air-gapped single-file HTML workbenches for internal teams.
+> - **Self-Serve Commercial Checkout**: Unlock single offline Pro studios (`$6.90–$9.90`) or the **8-in-1 Offline Developer Suite (`$29.00`)** via Base `USDC` / BSC `USDT` at **[https://z121245017-ai.github.io/try/](https://z121245017-ai.github.io/try/)**.
+
 Zero-dependency, 100% offline **Model Context Protocol (`MCP`) Server**, **CLI**, and **GitHub Action** enabling Claude Desktop, Cursor, Windsurf, Antigravity, and CI pipelines to migrate Postman Collections (`v2.0` / `v2.1`), Environments, and HTTP `.har` captures into Git-native **Bruno (`.bru`)** workspaces and CI-runnable **Hurl (`.hurl`)** test suites—while blocking leaked live API credentials before `git commit`.
 
 ## MCP Tools Exposed (`stdio`)
